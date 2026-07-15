@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "galaxis-pico-g2-teleop"
+version = "2.0.0"
+description = "Galaxis PICO 4 Ultra teleoperation for AgiBot G2"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Galaxis"}]
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+galaxis-pico-g2-teleop = "galaxis_pico_g2_teleop.hardware.g2_teleop_controller:main"
+
+[tool.setuptools.packages.find]
+include = ["galaxis_pico_g2_teleop*"]
+
+[tool.black]
+line-length = 120

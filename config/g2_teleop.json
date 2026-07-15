@@ -1,0 +1,50 @@
+{
+  "mapping": {
+    "coordinate_matrix": [
+      [0.0, 0.0, -1.0],
+      [-1.0, 0.0, 0.0],
+      [0.0, 1.0, 0.0]
+    ],
+    "orientation_coordinate_matrix": [
+      [0.0, 0.0, -1.0],
+      [-1.0, 0.0, 0.0],
+      [0.0, 1.0, 0.0]
+    ],
+    "orientation_axis_signs": [1.0, 1.0, 1.0],
+    "position_scale": 1.0,
+    "orientation_scale": 1.0,
+    "max_rotation_deg": 90.0,
+    "max_linear_speed_m_s": 0.2,
+    "max_angular_speed_deg_s": 120.0
+  },
+  "safety": {
+    "grip_threshold": 0.85,
+    "tracking_timeout_s": 0.2,
+    "status_check_interval_s": 1.0
+  },
+  "gripper": {
+    "left_group": "left_tool",
+    "right_group": "right_tool",
+    "target_type": "omnipicker",
+    "open_position": 0.0,
+    "closed_position": -0.785,
+    "position_epsilon": 0.01,
+    "arm_quiet_time_s": 0.10,
+    "arm_resume_delay_s": 0.025
+  },
+  "robot": {
+    "control_rate_hz": 50.0,
+    "command_lifetime_s": 0.06,
+    "left_frame": "arm_l_end_link",
+    "right_frame": "arm_r_end_link",
+    "accepted_start_modes": [0, 5],
+    "dry_run_left_pose": {
+      "position": [0.516, 0.433, 1.081],
+      "rotation_xyzw": [0.382, -0.146, 0.663, 0.626]
+    },
+    "dry_run_right_pose": {
+      "position": [0.579, -0.306, 1.158],
+      "rotation_xyzw": [0.320, 0.655, 0.651, 0.206]
+    }
+  }
+}
